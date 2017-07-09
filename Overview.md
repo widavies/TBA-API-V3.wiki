@@ -2,6 +2,9 @@ TBA-API-V3 is a Java implementation for the API found at https://www.thebluealli
 to be any other APIs up yet, so here's the TBA-API-V3.  
   
 **Project Structure**  
+Where's all the getters and setters?!? They're magically appearing! Exactly. It's super great. This project uses
+lombok, which means that by simply using the @Data annotation, all the getters and setters get automagically generated!
+
 The API is organized to help you keep track of the plethora of API calls. If you look on the https://www.thebluealliance.com/apidocs/v3, you'll notice that all the API calls begin with ```/event(s)```, ```/team(s)```, ```/district(s)```, ```/match(s)```, or ```/status```. Each of these groups of API calls corresponds to a class in the ```requests``` package such as ```EventRequest``` or ```TeamRequest``. These are the fundamental classes that are used to interact with the API.  
 
 All of the models in Java form can be found in the package ```/models```, you'll find three more packages -- ```/other```, ```/simple```, and ```/standard```. ```/standard``` stores the full models, ```/simple``` stores simplified models (according to the new V3 specifications``` and ```/other``` stores various other models that are less frequently used, such as the ```Robot``` model. Most of the packages within ```/other``` should be self explanatory.  
