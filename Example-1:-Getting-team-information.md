@@ -7,5 +7,5 @@
     // Each model has a handy .toString method
     System.out.println(team);
 
-Console output:
+Console output:  
 ```Team(address=null, postalCode=55920, GMAPSPlaceID=null, GMAPURL=null, latitude=0.0, longitude=0.0, locationName=null, website=http://byron4859.weebly.com/, rookieYear=2013, motto=Robotics is for Everyone )```
