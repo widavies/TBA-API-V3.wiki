@@ -4,6 +4,5 @@ These still need to be done, if you'd like to volunteer, great! If not, I'll upd
 /event/{event_key}/alliances  
 /event/{event_key}/insights  
 /event/{event_key}/rankings  
-Score breakdowns for matches  
 Score insights
 JUNIT Tests
