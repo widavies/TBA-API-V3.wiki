@@ -3,7 +3,7 @@
     // create tba object
     TBA tba = new TBA();
     // Pull oprs
-    EventOPR[] opr = new TBA().getOprs("2016casd"); // 2016casd is the event's key
+    EventOPR[] opr = tba.getOprs("2016casd"); // 2016casd is the event's key
     // Print
     for(EventOPR o : opr) System.out.println(o); // all models include a handy .toString method
 
